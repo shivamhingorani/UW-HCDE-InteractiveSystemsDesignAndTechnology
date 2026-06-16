@@ -1,0 +1,24 @@
+[submodule "HW0"]
+	path = HW0
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-HW0.git
+[submodule "HW1"]
+	path = HW1
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-HW1.git
+[submodule "HW2"]
+	path = HW2
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-HW2.git
+[submodule "HW3"]
+	path = HW3
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-HW3.git
+[submodule "HW4"]
+	path = HW4
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-HW4.git
+[submodule "HW5"]
+	path = HW5
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-HW5.git
+[submodule "HW6"]
+	path = HW6
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-HW6.git
+[submodule "Project"]
+	path = Project
+	url = git@github.com:shivamhingorani/UW-HCDE-InteractiveSystemsDesignAndTechnology-FinalProject.git
